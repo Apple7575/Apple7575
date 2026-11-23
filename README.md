@@ -3,7 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sucheol-jang-244652361/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-2463EB?style=flat-square" /></a>
   <a href="mailto:superstarrypassion@gmail.com"><img alt="Email Sucheol Jang" src="https://img.shields.io/badge/Email-Let's_talk-136F63?style=flat-square" /></a>
   <a href="https://github.com/Apple7575?tab=repositories"><img alt="Explore repositories" src="https://img.shields.io/badge/GitHub-Repositories-26374A?style=flat-square&amp;logo=github" /></a>
 </p>

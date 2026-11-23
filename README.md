@@ -95,7 +95,7 @@ RF plasma etching and impedance matching; PLECS and oscilloscope-based measureme
 ## Contact
 
 **Email:** [superstarrypassion@gmail.com](mailto:superstarrypassion@gmail.com)  
-**LinkedIn:** [Sucheol Jang](https://www.linkedin.com/in/sucheol-jang-244652361/)  
+**LinkedIn:**   
 Based in Seoul, South Korea · Interested in opportunities in the United States and Australia
 
 ---

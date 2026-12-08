@@ -34,7 +34,22 @@ A mobile app for medication reminders and checking combinations of medicines and
 
 <img src="assets/modubokyak-preview.gif" width="320" alt="Modubokyak: the public combination-check flow and app screen / 모두의 복약: 복용 점검 웹·앱 화면" />
 
-[App repository](https://github.com/modubokyak-com/app) · [Public web check](https://modubokyak.com/check/)
+**My role / 담당:** I designed and built the app end to end, including the React Native client, Supabase backend, and testing. / 앱 기획·설계부터 React Native 앱, Supabase 백엔드, 테스트까지 단독으로 진행했습니다.
+
+**What I built / 구현한 내용:** An account-scoped offline queue, one database record per scheduled dose, and a revision check that keeps stale responses from overwriting newer reminder changes. / 계정별 오프라인 큐, 복약 일정별 기록 중복 방지, 지연된 응답이 최신 알림 변경 사항을 덮어쓰지 않도록 하는 버전 비교를 구현했습니다.
+
+[App repository](https://github.com/modubokyak-com/app) · [Public web check](https://modubokyak.com/check/) · [Engineering case study / 설계 사례](https://github.com/modubokyak-com/app/blob/main/docs/portfolio/PROJECT_CASE_STUDY_KO.md) · [Existing test evidence / 기존 검증 자료](https://github.com/modubokyak-com/app/blob/main/docs/portfolio/EVIDENCE.md)
+
+<details>
+<summary>Planned reliability tests / 추가 검증 계획</summary>
+
+These are planned end-to-end scenarios, not new implementation or test results. / 아래는 추가로 검증할 시나리오이며, 새로 구현했거나 테스트를 완료했다는 뜻은 아닙니다.
+
+1. **Correctness under retries / 재시도 시 정합성:** Drop the response after the server saves a dose record, then retry. Verify that exactly one record remains and a late response cannot erase a newer change. / 서버 저장 후 응답이 유실되도록 한 뒤 재시도해, 기록이 하나만 남고 지연 응답이 최신 변경을 지우지 않는지 확인합니다.
+2. **Source of truth / 데이터 기준:** Edit a reminder while an older server snapshot is in flight. Verify that the newer edit wins and remains after the app restarts. / 이전 서버 조회 응답을 기다리는 중 알림을 수정해, 최신 변경이 유지되고 앱을 재시작해도 보존되는지 확인합니다.
+3. **Graceful degradation / 오프라인 복구:** Record a dose offline, restart the app, and reconnect. Verify that the pending change survives, syncs to the correct account, and is not duplicated. / 오프라인에서 복약을 기록한 뒤 앱을 재시작하고 재연결해, 미전송 변경이 보존되고 올바른 계정에 중복 없이 반영되는지 확인합니다.
+
+</details>
 
 ### 02 / Eodilog (어디로그)
 

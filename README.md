@@ -21,33 +21,49 @@ My experience connects **software development, AI-assisted workflows, RF researc
 
 안녕하세요, 장수철입니다. 전기공학을 전공했고, SSAFY에서 소프트웨어 개발과 AI 응용 프로젝트를 진행하고 있습니다. 한국을 비롯해 미국과 호주의 주니어 소프트웨어·백엔드 직무에 관심이 있습니다.
 
-- **[Fit](https://github.com/Apple7575/Fit):** 기업 공시 기반 취업 준비 서비스입니다. 팀 저장소의 README를 개편하고 로컬 실행·테스트 안내를 정리했습니다.
-- **[모두의 프롬프트](portfolio/everyones-prompt.md):** PM으로 참여해 Java 코딩 과제와 AI가 생성한 코드를 평가할 기준을 설계했습니다.
-- **[딱콕](portfolio/ddakkok.md):** 프런트엔드 리드로 참여해 서비스 흐름과 AI 기능을 화면에 연결했습니다. SSAFY × 카카오테크 AI 해커톤에서 팀으로 대한상공회의소 회장상을 받았습니다.
+- **[모두의 복약](https://github.com/modubokyak-com/app):** 복약 알림을 설정하고 약과 영양제의 조합을 점검할 수 있는 앱입니다.
+- **[어디로그](https://github.com/Apple7575/eodilog):** 친구들과 여행 후보지를 모으고, 투표로 고른 장소를 공동 일정으로 만드는 Android 앱입니다.
+- **[모두의 프롬프트](portfolio/everyones-prompt.md):** AI가 수정한 코드를 테스트하며 프롬프트 작성법을 연습하는 서비스입니다. PM으로 Java 과제와 평가 기준을 설계했습니다.
+- **[멍백홈](https://github.com/Apple7575/meongbackhome11):** 유실견 신고와 목격 정보를 모아 보호자가 제보를 확인할 수 있도록 돕는 모바일 웹 서비스입니다.
 
 ## Selected projects
 
-### 01 / Fit
-**AI-assisted company research and interview preparation**  
-**SSAFY Big Data & Distributed Systems team project · August–October 2026**
+### 01 / Modubokyak (모두의 복약)
 
-Fit helps job seekers research employers using public corporate disclosures and news, get conversational feedback on application essays, and practice interviews with AI-generated follow-up questions and answer analysis. The team seeded the company dataset with **2,662 listed companies** and used MediaPipe to analyze gaze and head pose during interview practice.
+A mobile app for medication reminders and checking combinations of medicines and supplements. The GIF shows the public web check and a documented app screen; no medication history was entered.
 
-**Team architecture:** React and TypeScript frontend · Java and Spring Boot API · Python, FastAPI, and LangGraph for AI agents and retrieval-augmented generation · PostgreSQL · Hadoop and Spark for data processing · Docker Compose and nginx.
+<img src="assets/modubokyak-preview.gif" width="320" alt="Modubokyak: the public combination-check flow and app screen / 모두의 복약: 복용 점검 웹·앱 화면" />
 
-**My contribution:** Rewrote the repository README to explain the product, architecture, local setup, and test commands. Added a documentation index and updated frontend, data pipeline, and infrastructure guides so contributors could find setup and verification instructions.
+[App repository](https://github.com/modubokyak-com/app) · [Public web check](https://modubokyak.com/check/)
 
-[Fit repository](https://github.com/Apple7575/Fit) · [English overview](https://github.com/Apple7575/Fit#english-overview)
+### 02 / Eodilog (어디로그)
 
-### 02 / Everyone's Prompt
-**Prompt-based coding practice for junior developers**  
-**Role:** PM · SSAFY team project · July–August 2026
+An Android app for planning trips with friends. Collect places, vote on where to go, and turn the results into a shared itinerary. The GIF uses the project's test data.
 
-How do you check whether AI-generated changes respect an existing codebase? I designed Java challenges and evaluation criteria covering multi-file investigation, normal and boundary behavior, error handling, state preservation, and existing interfaces.
+<img src="assets/eodilog-preview.gif" width="320" alt="Eodilog: group trips, voting, and a shared itinerary / 어디로그: 여행 목록, 투표, 공동 일정" />
 
-[**Read my contribution →**](portfolio/everyones-prompt.md) · [Team code and architecture](https://github.com/ddingorang/itsourprompt)
+[Project repository](https://github.com/Apple7575/eodilog)
 
-### 03 / DdakKok
+### 03 / Everyone's Prompt (모두의 프롬프트)
+
+A coding practice service where learners prompt an AI to change code, inspect the diff, and run tests. As PM, I designed Java challenges and evaluation criteria covering expected behavior, edge cases, and preservation of existing interfaces. The GIF is a local walkthrough using fixed demo responses.
+
+<img src="assets/everyones-prompt-preview.gif" width="720" alt="Everyone's Prompt: exercise selection, code edits, and grading / 모두의 프롬프트: 문제 선택, 코드 변경, 채점" />
+
+[My contribution](portfolio/everyones-prompt.md) · [Team repository](https://github.com/ddingorang/itsourprompt)
+
+### 04 / MeongBackHome (멍백홈)
+
+A mobile web app that brings lost-dog reports and sightings together so owners can review tips. The GIF shows repository screenshots of the homepage, example listings, and a report detail page.
+
+<img src="assets/meongbackhome-preview.gif" width="320" alt="MeongBackHome: homepage, example listings, and a sample report / 멍백홈: 홈, 예시 목록, 신고 상세" />
+
+[Project repository](https://github.com/Apple7575/meongbackhome11)
+
+<details>
+<summary>Additional projects / 다른 프로젝트</summary>
+
+### DdakKok
 **AI-assisted ingredient review for child-specific allergy and health profiles**  
 **Role:** Frontend lead; product/AI architecture and integration contributor · May–June 2026
 
@@ -55,7 +71,7 @@ I helped connect the product workflow, AI architecture, and frontend experience.
 
 [**Read my contribution →**](portfolio/ddakkok.md) · [Frontend repository](https://github.com/peanut-works/ddakkok-web) · [English demo guide](portfolio/ddakkok-frontend-guide.md)
 
-### 04 / GameCast
+### GameCast
 **Collaborative game-room, recording, and AI-assisted highlight workflow**  
 **Role:** Frontend contributor & AI media-processing prototype contributor · UMC-GameCast team project · July 2025
 
@@ -68,11 +84,13 @@ Built the React/TypeScript game waiting-room UI, including participant frames an
 
 [**Read my contribution →**](portfolio/gamecast.md) · [Figma UI design](https://www.figma.com/design/RbjgIaC3PpoGiOjXfc5Kz4/UMC-%EA%B2%9C%EC%BC%80?node-id=1002-24458&p=f&t=wh49YQ0i59rwGTYd-0) · [Team web-service repository](https://github.com/UMC-GameCast/gamecast-web-service) · [Waiting-room UI & routing PR](https://github.com/UMC-GameCast/gamecast-web-service/pull/8) · [Highlight workflow PR](https://github.com/UMC-GameCast/gamecast-web-service/pull/10)
 
-### 05 / Wireless Oxygen Concentration Controller
+### Wireless Oxygen Concentration Controller
 **An embedded monitoring and wireless-control prototype**  
 **Role:** Sensor integration, circuits, programming, and wireless control · Capstone · 2024
 
 Integrated oxygen sensing, circuit design, control logic, and wireless communication. **Silver Prize, 2024 Capstone Design Competition.** Public source and demo materials are not currently linked.
+
+</details>
 
 <sub>Team repositories show the complete team system. The case studies separate my individual contribution from team implementation. Presentation demos and mock data are identified in the linked guides.</sub>
 

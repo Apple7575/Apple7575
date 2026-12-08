@@ -7,13 +7,23 @@
   <a href="https://github.com/Apple7575?tab=repositories"><img alt="Explore repositories" src="https://img.shields.io/badge/GitHub-Repositories-26374A?style=flat-square&amp;logo=github" /></a>
 </p>
 
+[English](#hi-im-sucheol) · [한국어](#한국어-소개)
+
 ## Hi, I'm Sucheol
 
 I'm an **Electrical Engineering graduate building software and applied AI projects at SSAFY**. I enjoy turning an ambiguous problem into clear requirements, working features, and checks that make the result assessable.
 
-My experience connects **software development, AI-assisted workflows, RF research, and embedded systems**. I'm exploring **junior software and backend roles in the United States and Australia**, with additional interests in applied AI, cloud, and electrical engineering.
+My experience connects **software development, AI-assisted workflows, RF research, and embedded systems**. I'm exploring **junior software and backend roles in South Korea, the United States, and Australia**, with additional interests in applied AI, cloud, and electrical engineering.
 
 **Start here:** [Project case studies](#selected-projects) · [Technical experience](#technical-experience) · [Background](#background) · [Contact](#contact)
+
+## 한국어 소개
+
+안녕하세요, 장수철입니다. 전기공학을 전공했고, SSAFY에서 소프트웨어 개발과 AI 응용 프로젝트를 진행하고 있습니다. 한국을 비롯해 미국과 호주의 주니어 소프트웨어·백엔드 직무에 관심이 있습니다.
+
+- **[Fit](https://github.com/Apple7575/Fit):** 기업 공시 기반 취업 준비 서비스입니다. 팀 저장소의 README를 개편하고 로컬 실행·테스트 안내를 정리했습니다.
+- **[모두의 프롬프트](portfolio/everyones-prompt.md):** PM으로 참여해 Java 코딩 과제와 AI가 생성한 코드를 평가할 기준을 설계했습니다.
+- **[딱콕](portfolio/ddakkok.md):** 프런트엔드 리드로 참여해 서비스 흐름과 AI 기능을 화면에 연결했습니다. SSAFY × 카카오테크 AI 해커톤에서 팀으로 대한상공회의소 회장상을 받았습니다.
 
 ## Selected projects
 
@@ -26,6 +36,8 @@ Fit helps job seekers research employers using public corporate disclosures and 
 **Team architecture:** React and TypeScript frontend · Java and Spring Boot API · Python, FastAPI, and LangGraph for AI agents and retrieval-augmented generation · PostgreSQL · Hadoop and Spark for data processing · Docker Compose and nginx.
 
 **My contribution:** Rewrote the repository README to explain the product, architecture, local setup, and test commands. Added a documentation index and updated frontend, data pipeline, and infrastructure guides so contributors could find setup and verification instructions.
+
+[Fit repository](https://github.com/Apple7575/Fit) · [English overview](https://github.com/Apple7575/Fit#english-overview)
 
 ### 02 / Everyone's Prompt
 **Prompt-based coding practice for junior developers**  
@@ -95,7 +107,7 @@ RF plasma etching and impedance matching; PLECS and oscilloscope-based measureme
 
 **Email:** [superstarrypassion@gmail.com](mailto:superstarrypassion@gmail.com)  
 **LinkedIn:**   
-Based in Seoul, South Korea · Interested in opportunities in the United States and Australia
+Based in Seoul, South Korea · Open to roles in South Korea, the United States, and Australia
 
 ---
 
